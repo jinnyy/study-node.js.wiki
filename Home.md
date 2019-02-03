@@ -26,9 +26,8 @@ keyword: `Node.js`, `React`, `Koa`, `javascript`, `typescript`
 #### React[3]
     2-3-1) LifeCycle Methods
 #### React[4]: Additional things
-    2-4-1) Infinite Grid (Library)
-    2-4-2) Redux (Library)
-    2-4-3) Router
+    2-4-1) Redux (Library)
+    2-4-2) Router
 <br>
 
 
