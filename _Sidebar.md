@@ -9,7 +9,7 @@
 * <a href="https://github.com/jinnyy/study-node.js/wiki/2.1.2-React-Components">2.1.2 React Components</a>
 * <a href="https://github.com/jinnyy/study-node.js/wiki/2.1.3-Components-Interacting">2.1.3 Components Interacting</a>
 * <a href="https://github.com/jinnyy/study-node.js/wiki/2.2.1-Stateless-Components-From-Stateful-Components">2.2.1 Stateless Components From Stateful Components</a>
-* <a href="https://github.com/jinnyy/study-node.js/wiki/2.2.2-Advanced-React>2.2.2 Advanced React</a>
+* <a href="https://github.com/jinnyy/study-node.js/wiki/2.2.2-Advanced-React">2.2.2 Advanced React</a>
 * <a href="https://github.com/jinnyy/study-node.js/wiki/2.3.1-LifeCycle-Methods">2.3.1 LifeCycle Methods</a>
 * <a href="https://github.com/jinnyy/study-node.js/wiki/2.4.1-Redux">2.4.1 Redux</a>
 * <a href="https://github.com/jinnyy/study-node.js/wiki/2.4.2-Router">2.4.2 Router</a>
